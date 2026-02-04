@@ -1,0 +1,13 @@
+{
+    "manifest_version": 3,
+    "name": "Color Tab",
+    "version": "1.0",
+    "description": "Shows a random color on each new tab",
+    "chrome_url_overrides": {
+        "newtab": "newtab.html"
+    },
+    "icons": {
+        "48": "icon48.png",
+        "128": "icon128.png"
+    }
+}
